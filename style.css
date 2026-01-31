@@ -1,0 +1,25 @@
+body {
+  background: #eaf6e4;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: snow;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
